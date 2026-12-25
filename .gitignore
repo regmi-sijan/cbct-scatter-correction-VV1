@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# macOS
+.DS_Store
+# raw simulation images: large, and the scripts can make them again
+results/**/*.mhd
+results/**/*.raw
+# private working notes, never published
+notes/

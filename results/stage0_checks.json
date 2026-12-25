@@ -1,0 +1,39 @@
+{
+  "note": "SIMULATED tool check only, not a project result. Water cylinder, 120 kVp, no grid, no bow-tie, ideal energy-integrating panel, central 4 x 4 cm.",
+  "machine": {
+    "python": "3.13.18",
+    "cpu_cores": 2,
+    "where": "cloud workspace"
+  },
+  "gate": [
+    {
+      "diameter_cm": 20.0,
+      "photons": 20000000.0,
+      "spr_energy": 0.707,
+      "spr_stat_error": 0.018,
+      "primary_transmission": 0.01312,
+      "photons_per_s": 427281
+    },
+    {
+      "diameter_cm": 24.0,
+      "photons": 20000000.0,
+      "spr_energy": 1.083,
+      "spr_stat_error": 0.037,
+      "primary_transmission": 0.00603,
+      "photons_per_s": 328643
+    }
+  ],
+  "open_field_photons_per_s": 508400,
+  "spekpy_central_ray_primary_transmission": {
+    "20 cm": 0.01265,
+    "24 cm": 0.00568
+  },
+  "rtk": {
+    "true_mu": 0.02,
+    "mean_midplane": 0.02,
+    "mean_inside": 0.019975,
+    "sd_midplane": 2e-06,
+    "project_s": 10.473786,
+    "fdk_s": 2.101796
+  }
+}

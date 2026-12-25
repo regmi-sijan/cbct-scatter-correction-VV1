@@ -1,0 +1,67 @@
+{
+  "note": "SIMULATED. No scatter, no noise, one photon energy.",
+  "diameter_mm": 160.0,
+  "energy_keV": 60.0,
+  "views": 720,
+  "pixel_mm": 1.0,
+  "voxel_mm": 1.0,
+  "rays_across_pixel": 3,
+  "hann": 1.0,
+  "project_s": 61.41098642349243,
+  "fdk_s": 11.014899253845215,
+  "pass_mark_HU": 10.0,
+  "worst_error_HU": 0.7332150434738903,
+  "passed": true,
+  "regions": [
+    {
+      "region": "bone",
+      "true_mu_per_cm": 0.6044160000000001,
+      "recon_mu_per_cm": 0.6045669689774513,
+      "true_HU": 1935.4832442933462,
+      "recon_HU": 1936.2164593368204,
+      "error_HU": 0.7332150434738903,
+      "sd_HU": 0.3467904181293591,
+      "voxels": 4928
+    },
+    {
+      "region": "fat",
+      "true_mu_per_cm": 0.18752999999999997,
+      "recon_mu_per_cm": 0.18753623589873314,
+      "true_HU": -89.2180670228267,
+      "recon_HU": -89.18778096778469,
+      "error_HU": 0.030286055042013933,
+      "sd_HU": 0.7955644781452039,
+      "voxels": 4994
+    },
+    {
+      "region": "lung",
+      "true_mu_per_cm": 0.053378,
+      "recon_mu_per_cm": 0.05340407136827707,
+      "true_HU": -740.7576493443419,
+      "recon_HU": -740.631027837411,
+      "error_HU": 0.126621506930894,
+      "sd_HU": 0.7328074885126983,
+      "voxels": 4994
+    },
+    {
+      "region": "water, centre",
+      "true_mu_per_cm": 0.2059,
+      "recon_mu_per_cm": 0.20590892061591148,
+      "true_HU": 0.0,
+      "recon_HU": 0.043324992284978804,
+      "error_HU": 0.043324992284978804,
+      "sd_HU": 1.8626308376096177,
+      "voxels": 4928
+    },
+    {
+      "region": "water, edge",
+      "true_mu_per_cm": 0.2059,
+      "recon_mu_per_cm": 0.20592961460351944,
+      "true_HU": 0.0,
+      "recon_HU": 0.1438300316631038,
+      "error_HU": 0.1438300316631038,
+      "sd_HU": 1.2666287558818632,
+      "voxels": 3476
+    }
+  ]
+}

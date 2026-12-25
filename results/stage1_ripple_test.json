@@ -1,0 +1,89 @@
+{
+  "note": "SIMULATED. No scatter, no noise, 60 keV, 20 cm phantom.",
+  "cases": [
+    {
+      "views": 360,
+      "rays_across_pixel": 1,
+      "hann": 0.0,
+      "largest_spread_HU": 17.039478560181397,
+      "worst_error_HU": 0.26806283772941375,
+      "spread_HU": {
+        "bone": 5.991868768611062,
+        "fat": 17.039478560181397,
+        "lung": 15.901270014473162,
+        "water, centre": 10.718889164703528,
+        "water, edge": 10.302140405279461
+      }
+    },
+    {
+      "views": 360,
+      "rays_across_pixel": 1,
+      "hann": 1.0,
+      "largest_spread_HU": 4.303603127871058,
+      "worst_error_HU": 0.22895561253487404,
+      "spread_HU": {
+        "bone": 0.9832002584166162,
+        "fat": 2.777757957469601,
+        "lung": 2.6037717535354528,
+        "water, centre": 4.303603127871058,
+        "water, edge": 2.9598613243166496
+      }
+    },
+    {
+      "views": 720,
+      "rays_across_pixel": 1,
+      "hann": 0.0,
+      "largest_spread_HU": 11.781152119998461,
+      "worst_error_HU": 0.3753404642784437,
+      "spread_HU": {
+        "bone": 4.233225641592128,
+        "fat": 11.781152119998461,
+        "lung": 10.934572012379453,
+        "water, centre": 4.986068516546311,
+        "water, edge": 8.458161144008503
+      }
+    },
+    {
+      "views": 720,
+      "rays_across_pixel": 1,
+      "hann": 1.0,
+      "largest_spread_HU": 2.8409874072929844,
+      "worst_error_HU": 0.2582805894311946,
+      "spread_HU": {
+        "bone": 0.48771372892463694,
+        "fat": 1.4094574116971008,
+        "lung": 1.335254570383546,
+        "water, centre": 1.5306178310880598,
+        "water, edge": 2.8409874072929844
+      }
+    },
+    {
+      "views": 720,
+      "rays_across_pixel": 3,
+      "hann": 0.0,
+      "largest_spread_HU": 7.612868022189926,
+      "worst_error_HU": 0.7659628600849445,
+      "spread_HU": {
+        "bone": 2.7299536084629605,
+        "fat": 7.612868022189926,
+        "lung": 7.076240881948201,
+        "water, centre": 2.3845442176211646,
+        "water, edge": 4.010262242448256
+      }
+    },
+    {
+      "views": 720,
+      "rays_across_pixel": 3,
+      "hann": 1.0,
+      "largest_spread_HU": 1.335666338698744,
+      "worst_error_HU": 0.701010008353627,
+      "spread_HU": {
+        "bone": 0.28448629855173097,
+        "fat": 0.6425209467707725,
+        "lung": 0.6018121582747678,
+        "water, centre": 1.335666338698744,
+        "water, edge": 1.150608682165247
+      }
+    }
+  ]
+}
